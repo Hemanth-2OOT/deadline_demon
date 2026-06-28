@@ -1,0 +1,35 @@
+[
+  {
+    "id": "task-1",
+    "title": "Finish Physics Assignment",
+    "description": "Complete problems 1-10 on page 42.",
+    "deadline": "2026-06-27T10:00:00Z",
+    "priority": "High",
+    "estimatedHours": 3,
+    "category": "Study",
+    "status": "pending",
+    "createdAt": "2026-06-25T14:00:00Z"
+  },
+  {
+    "id": "task-2",
+    "title": "Review presentation slides",
+    "description": "Look over the slides for tomorrow's meeting.",
+    "deadline": "2026-06-26T22:00:00Z",
+    "priority": "Medium",
+    "estimatedHours": 1,
+    "category": "Work",
+    "status": "pending",
+    "createdAt": "2026-06-26T09:00:00Z"
+  },
+  {
+    "id": "task-3",
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread, and coffee.",
+    "deadline": "2026-06-27T18:00:00Z",
+    "priority": "Low",
+    "estimatedHours": 1.5,
+    "category": "Personal",
+    "status": "pending",
+    "createdAt": "2026-06-26T12:00:00Z"
+  }
+]
